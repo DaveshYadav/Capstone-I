@@ -5,6 +5,7 @@ Project: Capstone Project – Sprint 0
 Course: Capstone
 Term: Spring 2026
 
+
 Team Information
 
 Project Name: Capstone Project (Sprint 0)
@@ -21,10 +22,12 @@ John Timpani
 
 Davesh Yadav
 
+
 Project Overview
 
 This capstone project focuses on designing and developing a solution based on real-world requirements.
 Sprint 0 is dedicated to understanding the problem domain, selecting tools and technologies, setting up the project infrastructure, and gathering initial project requirements. This sprint lays the foundation for all future development work.
+
 
 Sprint 0 Objectives
 
@@ -41,6 +44,7 @@ Create the initial project backlog
 Plan tasks for upcoming sprints
 
 Prepare Sprint 0 documentation
+
 
 Tools & Technologies
 
